@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz História do Brasil - CPA</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 20px;
+    }
+    .quiz-container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+    }
+    .question {
+      margin-top: 15px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+    .answers label {
+      display: block;
+      margin-bottom: 6px;
+      cursor: pointer;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #4CAF50;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Quiz História do Brasil - CPA</h1>
+    <form id="quizForm"><!-- Questões -->
+  <div class="question">1. Sobre o estudo da História, podemos afirmar que:</div>
+  <div class="answers">
+    <label><input type="radio" name="q1" value="a"> a) Serve apenas para conhecer datas e fatos passados.</label>
+    <label><input type="radio" name="q1" value="b"> b) Ajuda a entender o presente e projetar o futuro.</label>
+    <label><input type="radio" name="q1" value="c"> c) Não tem ligação com a sociedade atual.</label>
+    <label><input type="radio" name="q1" value="d"> d) É restrito apenas ao Brasil.</label>
+  </div>
+
+  <div class="question">2. A formação da sociedade brasileira ocorreu principalmente pela contribuição de três etnias:</div>
+  <div class="answers">
+    <label><input type="radio" name="q2" value="a"> a) Negros, brancos e chineses.</label>
+    <label><input type="radio" name="q2" value="b"> b) Índios, brancos e negros.</label>
+    <label><input type="radio" name="q2" value="c"> c) Índios, árabes e brancos.</label>
+    <label><input type="radio" name="q2" value="d"> d) Negros, japoneses e europeus.</label>
+  </div>
+
+  <div class="question">3. Os movimentos nativistas e separatistas do século XVIII tinham como característica:</div>
+  <div class="answers">
+    <label><input type="radio" name="q3" value="a"> a) Apoio direto de Portugal.</label>
+    <label><input type="radio" name="q3" value="b"> b) A luta pela independência e contra os abusos coloniais.</label>
+    <label><input type="radio" name="q3" value="c"> c) Incentivo à escravidão.</label>
+    <label><input type="radio" name="q3" value="d"> d) A defesa do absolutismo português.</label>
+  </div>
+
+  <div class="question">4. A Inconfidência Mineira (1789) foi um movimento:</div>
+  <div class="answers">
+    <label><input type="radio" name="q4" value="a"> a) De caráter popular e escravista.</label>
+    <label><input type="radio" name="q4" value="b"> b) Liderado por Tiradentes e inspirado nas ideias iluministas.</label>
+    <label><input type="radio" name="q4" value="c"> c) Organizado por Portugal contra os colonos.</label>
+    <label><input type="radio" name="q4" value="d"> d) Exclusivamente militar.</label>
+  </div>
+
+  <div class="question">5. A vinda da Família Real para o Brasil em 1808 foi consequência de:</div>
+  <div class="answers">
+    <label><input type="radio" name="q5" value="a"> a) Uma guerra entre Espanha e Portugal.</label>
+    <label><input type="radio" name="q5" value="b"> b) A fuga de Portugal diante da invasão napoleônica.</label>
+    <label><input type="radio" name="q5" value="c"> c) A independência do Brasil.</label>
+    <label><input type="radio" name="q5" value="d"> d) A crise do café em Portugal.</label>
+  </div>
+
+  <div class="question">6. A primeira Constituição brasileira foi promulgada em:</div>
+  <div class="answers">
+    <label><input type="radio" name="q6" value="a"> a) 1815</label>
+    <label><input type="radio" name="q6" value="b"> b) 1822</label>
+    <label><input type="radio" name="q6" value="c"> c) 1824</label>
+    <label><input type="radio" name="q6" value="d"> d) 1831</label>
+  </div>
+
+  <div class="question">7. O período regencial (1831-1840) foi marcado por:</div>
+  <div class="answers">
+    <label><input type="radio" name="q7" value="a"> a) Grande estabilidade política.</label>
+    <label><input type="radio" name="q7" value="b"> b) Diversos conflitos e revoltas regionais.</label>
+    <label><input type="radio" name="q7" value="c"> c) O governo de D. Pedro II.</label>
+    <label><input type="radio" name="q7" value="d"> d) O crescimento da economia cafeeira.</label>
+  </div>
+
+  <div class="question">8. O Segundo Reinado foi caracterizado por:</div>
+  <div class="answers">
+    <label><input type="radio" name="q8" value="a"> a) Centralização política, café e imigração europeia.</label>
+    <label><input type="radio" name="q8" value="b"> b) A vitória dos movimentos separatistas.</label>
+    <label><input type="radio" name="q8" value="c"> c) O isolamento internacional.</label>
+    <label><input type="radio" name="q8" value="d"> d) A criação da CLT.</label>
+  </div>
+
+  <div class="question">9. O movimento abolicionista ganhou força no século XIX e culminou com:</div>
+  <div class="answers">
+    <label><input type="radio" name="q9" value="a"> a) A Constituição de 1824.</label>
+    <label><input type="radio" name="q9" value="b"> b) A Lei Áurea (1888).</label>
+    <label><input type="radio" name="q9" value="c"> c) A Proclamação da República.</label>
+    <label><input type="radio" name="q9" value="d"> d) A Independência do Brasil.</label>
+  </div>
+
+  <div class="question">10. A economia cafeeira foi importante porque:</div>
+  <div class="answers">
+    <label><input type="radio" name="q10" value="a"> a) Substituiu totalmente a cana-de-açúcar.</label>
+    <label><input type="radio" name="q10" value="b"> b) Tornou-se a base da economia e trouxe imigrantes para o Brasil.</label>
+    <label><input type="radio" name="q10" value="c"> c) Foi o motivo da vinda da família real.</label>
+    <label><input type="radio" name="q10" value="d"> d) Foi exclusiva do Nordeste.</label>
+  </div>
+
+  <div class="question">11. A Primeira República (1889–1930) também ficou conhecida como:</div>
+  <div class="answers">
+    <label><input type="radio" name="q11" value="a"> a) República Populista.</label>
+    <label><input type="radio" name="q11" value="b"> b) República Velha.</label>
+    <label><input type="radio" name="q11" value="c"> c) República Democrática.</label>
+    <label><input type="radio" name="q11" value="d"> d) Estado Novo.</label>
+  </div>
+
+  <div class="question">12. A política do “café com leite” era uma aliança entre:</div>
+  <div class="answers">
+    <label><input type="radio" name="q12" value="a"> a) São Paulo e Rio de Janeiro.</label>
+    <label><input type="radio" name="q12" value="b"> b) Minas Gerais e São Paulo.</label>
+    <label><input type="radio" name="q12" value="c"> c) Rio Grande do Sul e São Paulo.</label>
+    <label><input type="radio" name="q12" value="d"> d) Bahia e Minas Gerais.</label>
+  </div>
+
+  <div class="question">13. A Guerra de Canudos (1896–1897) ocorreu na Bahia e foi liderada por:</div>
+  <div class="answers">
+    <label><input type="radio" name="q13" value="a"> a) Tiradentes.</label>
+    <label><input type="radio" name="q13" value="b"> b) Antônio Conselheiro.</label>
+    <label><input type="radio" name="q13" value="c"> c) Getúlio Vargas.</label>
+    <label><input type="radio" name="q13" value="d"> d) Dom Pedro II.</label>
+  </div>
+
+  <div class="question">14. A Constituição de 1934 trouxe importantes avanços sociais, como:</div>
+  <div class="answers">
+    <label><input type="radio" name="q14" value="a"> a) O fim da escravidão.</label>
+    <label><input type="radio" name="q14" value="b"> b) O direito de voto às mulheres.</label>
+    <label><input type="radio" name="q14" value="c"> c) O fim da monarquia.</label>
+    <label><input type="radio" name="q14" value="d"> d) A independência do Brasil.</label>
+  </div>
+
+  <div class="question">15. Durante a Era Vargas, a CLT (Consolidação das Leis do Trabalho) foi criada em:</div>
+  <div class="answers">
+    <label><input type="radio" name="q15" value="a"> a) 1930</label>
+    <label><input type="radio" name="q15" value="b"> b) 1937</label>
+    <label><input type="radio" name="q15" value="c"> c) 1943</label>
+    <label><input type="radio" name="q15" value="d"> d) 1945</label>
+  </div>
+
+  <div class="question">16. O Brasil participou da Segunda Guerra Mundial enviando tropas para:</div>
+  <div class="answers">
+    <label><input type="radio" name="q16" value="a"> a) A África.</label>
+    <label><input type="radio" name="q16" value="b"> b) O Japão.</label>
+    <label><input type="radio" name="q16" value="c"> c) A Itália.</label>
+    <label><input type="radio" name="q16" value="d"> d) A Alemanha.</label>
+  </div>
+
+  <div class="question">17. O golpe militar que iniciou a Ditadura no Brasil ocorreu em:</div>
+  <div class="answers">
+    <label><input type="radio" name="q17" value="a"> a) 1950</label>
+    <label><input type="radio" name="q17" value="b"> b) 1964</label>
+    <label><input type="radio" name="q17" value="c"> c) 1968</label>
+    <label><input type="radio" name="q17" value="d"> d) 1979</label>
+  </div>
+
+  <div class="question">18. O AI-5 (1968) ficou conhecido como:</div>
+  <div class="answers">
+    <label><input type="radio" name="q18" value="a"> a) Abertura política.</label>
+    <label><input type="radio" name="q18" value="b"> b) O mais duro ato da ditadura, com censura e repressão.</label>
+    <label><input type="radio" name="q18" value="c"> c) A lei que garantiu eleições diretas.</label>
+    <label><input type="radio" name="q18" value="d"> d) A criação da CLT.</label>
+  </div>
+
+  <div class="question">19. O presidente que iniciou a abertura política e revogou os atos institucionais foi:</div>
+  <div class="answers">
+    <label><input type="radio" name="q19" value="a"> a) Médici</label>
+    <label><input type="radio" name="q19" value="b"> b) Costa e Silva</label>
+    <label><input type="radio" name="q19" value="c"> c) Geisel</label>
+    <label><input type="radio" name="q19" value="d"> d) Figueiredo</label>
+  </div>
+
+  <div class="question">20. A Nova República começou com a eleição indireta de:</div>
+  <div class="answers">
+    <label><input type="radio" name="q20" value="a"> a) Juscelino Kubitschek.</label>
+    <label><input type="radio" name="q20" value="b"> b) Tancredo Neves (que faleceu antes da posse).</label>
+    <label><input type="radio" name="q20" value="c"> c) Fernando Collor.</label>
+    <label><input type="radio" name="q20" value="d"> d) Getúlio Vargas.</label>
+  </div>
+
+  <button type="button" onclick="checkAnswers()">Ver Resultado</button>
+</form>
+<div id="result"></div>
+
+  </div>  <script>
+    function checkAnswers() {
+      const answers = {
+        q1: 'b',
+        q2: 'b',
+        q3: 'b',
+        q4: 'b',
+        q5: 'b',
+        q6: 'c',
+        q7: 'b',
+        q8: 'a',
+        q9: 'b',
+        q10: 'b',
+        q11: 'b',
+        q12: 'b',
+        q13: 'b',
+        q14: 'b',
+        q15: 'c',
+        q16: 'c',
+        q17: 'b',
+        q18: 'b',
+        q19: 'c',
+        q20: 'b'
+      };
+
+      let score = 0;
+      let total = Object.keys(answers).length;
+
+      for (let q in answers) {
+        let selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) {
+          score++;
+        }
+      }
+
+      document.getElementById('result').innerText = `Você acertou ${score} de ${total} questões.`;
+    }
+  </script></body>
+</html>
